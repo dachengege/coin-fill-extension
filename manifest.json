@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "纪念币预约 · 信息快填",
+  "version": "2.0.0",
+  "description": "在中国农业银行纪念币预约页面，一键填写姓名、身份证号、手机号等个人信息。只填表，不提交、不碰验证码。",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": [
+    "https://eapply.abchina.com.cn/*",
+    "https://coin.abchina.com.cn/*",
+    "https://www.abchina.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "纪念币预约信息快填",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://eapply.abchina.com.cn/*",
+        "https://coin.abchina.com.cn/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}

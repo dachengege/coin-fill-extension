@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>纪念币预约 · 信息快填</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <div class="brand">
+        <div class="coin">¥</div>
+        <div class="brand-text">
+          <h1>纪念币预约 · 快填</h1>
+          <p>中国农业银行专用</p>
+        </div>
+      </div>
+      <div id="siteState" class="site-state">检测中…</div>
+    </div>
+
+    <button id="fillBtn" class="btn btn-primary btn-top">一键填充</button>
+    <div id="status" class="status"></div>
+    <div id="results"></div>
+
+    <div class="section">
+      <div class="section-title">我的信息 <span class="hint">仅保存在本机浏览器</span></div>
+      <div id="fields"></div>
+      <button id="saveBtn" class="btn btn-ghost">保存信息</button>
+    </div>
+
+    <details class="section advanced">
+      <summary>高级：字段绑定与探测</summary>
+      <p class="tiny">自动填充找不到某个输入框时，展开这里点对应字段的「绑定」，再到页面上点那个输入框即可。绑定一次，以后都按它填。</p>
+      <div id="bindList"></div>
+      <div id="probeArea">
+        <button id="probeBtn" class="btn btn-ghost btn-sm">探测当前页面输入框</button>
+        <div id="probeList" class="probe-list"></div>
+      </div>
+    </details>
+
+    <div class="footer">图形验证码 / 短信码需您手动填写 · 提交前请核对信息</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

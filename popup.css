@@ -1,0 +1,51 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; color: #1f2937; background: #f7f8fa; }
+.app { width: 360px; padding: 16px; }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+.brand { display: flex; gap: 10px; align-items: center; }
+.coin { width: 38px; height: 38px; border-radius: 50%; background: linear-gradient(135deg,#ffd76a,#e8a91c); color: #7a4b00; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 20px; box-shadow: 0 2px 6px rgba(0,0,0,.15); }
+h1 { font-size: 15px; margin: 0 0 2px; }
+.brand-text p { margin: 0; font-size: 11px; color: #8a94a6; }
+.site-state { font-size: 11px; padding: 4px 8px; border-radius: 10px; background: #eef0f3; color: #6b7280; white-space: nowrap; }
+.site-state.on { background: #e6f6ee; color: #0a7a43; }
+.site-state.off { background: #fdecec; color: #c0392b; }
+.section { background: #fff; border: 1px solid #eceef1; border-radius: 10px; padding: 12px; margin-bottom: 12px; }
+.section-title { font-size: 13px; font-weight: 600; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; }
+.hint { font-size: 11px; font-weight: 400; color: #9aa3b2; }
+.field { margin-bottom: 9px; }
+.field label { display: block; font-size: 12px; color: #4b5563; margin-bottom: 4px; }
+.field input { width: 100%; height: 34px; border: 1px solid #dfe3e8; border-radius: 6px; padding: 0 10px; font-size: 13px; outline: none; }
+.field input:focus { border-color: #00954c; box-shadow: 0 0 0 2px rgba(0,149,76,.12); }
+.btn { border: 0; border-radius: 6px; cursor: pointer; font-size: 13px; padding: 8px 12px; }
+.btn-primary { width: 100%; background: #00954c; color: #fff; font-weight: 600; height: 40px; }
+.btn-primary:hover { background: #007d3f; }
+.btn-top { height: 46px; font-size: 15px; letter-spacing: 1px; box-shadow: 0 3px 10px rgba(0,149,76,.28); margin-bottom: 10px; }
+.btn-ghost { background: #f0f2f5; color: #374151; width: 100%; margin-top: 4px; }
+.btn-ghost:hover { background: #e6e9ed; }
+.btn-sm { font-size: 12px; padding: 6px 10px; width: 100%; margin-top: 8px; }
+.btn-mini { font-size: 11px; padding: 3px 8px; background: #e8f3ee; color: #007a3d; }
+.btn-mini.danger { background: #fdecec; color: #c0392b; }
+.status { font-size: 12px; margin: 10px 0 6px; min-height: 16px; color: #6b7280; }
+.status.ok { color: #0a7a43; }
+.status.err { color: #c0392b; }
+.res { display: flex; justify-content: space-between; font-size: 12px; padding: 5px 8px; border-radius: 5px; margin-top: 4px; background: #f7f8fa; }
+.res.ok { color: #0a7a43; }
+.res.bad { color: #c0392b; }
+.advanced summary { cursor: pointer; font-size: 12px; font-weight: 600; color: #4b5563; }
+.advanced .tiny { font-size: 11px; color: #8a94a6; line-height: 1.5; margin: 8px 0; }
+.bind-row { display: flex; align-items: center; gap: 6px; font-size: 12px; padding: 5px 0; border-top: 1px solid #f0f2f5; }
+.bind-row > span:first-child { flex: 1; }
+.bind-state { font-size: 11px; color: #9aa3b2; }
+.bind-state.yes { color: #0a7a43; }
+.probe-list { margin-top: 6px; max-height: 320px; overflow: auto; }
+.probe { font-size: 11px; padding: 4px 0; border-bottom: 1px solid #f2f3f5; word-break: break-all; }
+.probe b { color: #374151; }
+.probe code { color: #6b7280; background: #f3f4f6; padding: 1px 4px; border-radius: 3px; }
+.probe-hint { font-size: 11px; color: #0a7a43; background: #e8f3ee; padding: 5px 7px; border-radius: 5px; margin-bottom: 4px; }
+.probe-row { display: flex; flex-direction: column; gap: 4px; padding: 6px 0; }
+.probe-info { line-height: 1.5; }
+.probe-idx { display: inline-block; min-width: 18px; height: 18px; line-height: 18px; text-align: center; background: #00954c; color: #fff; border-radius: 4px; font-size: 11px; margin-right: 4px; }
+.probe-btns { display: flex; gap: 5px; flex-wrap: wrap; }
+.probe-btns .btn-mini { border: 1px solid #b8dfc9; }
+.probe-val { color: #b45309; font-size: 10px; }
+.footer { font-size: 11px; color: #9aa3b2; text-align: center; line-height: 1.6; padding: 2px 0; }
